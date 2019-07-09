@@ -9,6 +9,17 @@ Ziel (wild):
 Atome und Umgebungsfaktoren wie Wärme oder Licht abstrakt so zu simulieren, dass diese virtuellen Atome nach Naturgesetz-ähnlichen Prinzipien (abstrahiert) miteinander zu Molekülen reagieren können. Der Versuch, eine Box voller virtueller positiv und negativ geladener virtueller Kraftfelder zu gestalten. Die Kraftfelder sollen sich ähnlich der Protonen und Elektronen verhalten, zusammen mit einem Massekern, ähnlich realer Atome, bedeutet, dass sie aus Elektronen, Protonen und Neutronen bestehen, dass die Elektronen ihren Erregungszustand ändern können („auf höhere Schalen springen“), und dass sie miteinander zu Molekülen endotherm oder exotherm reagieren und zerfallen können. Elektronen und Protonen als Kraftfelder, eventuell Partikel- oder Vektorensysteme, simulieren.  
 Diese Simulation laufen lassen, bis eins dieser virtuellen Moleküle sich selbst repliziert, weil es in seiner technischen Struktur liegt.  
 
+### Mathematik
+Rekursive Funktionen wie die Ackermann-Funktion referenzieren sich selbst in sich selbst und geben sich selbst leicht verändert wieder.  
+Ist das schon Leben?  
+![Formel1](f1.gif)
+LaTeX:  
+```
+\lim\limits_{n \rightarrow \infty}{f_n\left ( x \right )}= {f_n_+_1(x+y)}
+``` 
+n sei Generation  
+y sei Mutation  
+  
 ### Computerviren
   
 Fork-bomb in Batch und Bash im Ordner [PETRI_DISH](PETRI_DISH)  
