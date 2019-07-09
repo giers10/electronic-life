@@ -8,27 +8,38 @@ Definition Leben plus Kommentare:
 
 ```
 - Energie- und Stoffwechsel und damit Wechselwirkung mit ihrer Umwelt
-```
+```  
+
 Umwelt als 3D-Matrix oder Turingmaschine, mathematisch lösbar  
+
 ```
 - Organisiertheit und Selbstregulation (Homöostase).
-- ```  
+```  
+
 Das scheint esoterisch. Warum steht das da?  
+
 ```
 - Reizbarkeit, das heißt sie sind fähig, auf chemische oder physikalische Änderungen in ihrer Umwelt zu reagieren.
-```
+```  
+
 Frage nach Physis von Mathematik -> Turingmaschine (ist die Turingmaschine ein mathematischer Beweis für irgendetwas?)  
+
 ```
 - Fortpflanzung, das heißt, sie sind zur Reproduktion fähig.
-```
+```  
+
 Rekursive Funktionen, mathematisch lösbar (mit unendlich Iterationen: nur mathematisch als Gedankenexperiment / nicht anwendbar)  
+
 ```
 - Vererbung, das heißt, sie können Informationen (Erbgut) an ihre Nachkommen übermitteln.
-```
+```  
+
 Gibt es einen Beweis dafür, dass eine Situation unmöglich mehrfach exakt gleich auftreten kann? Damit wäre auch jenes Esoterik, dass Reproduktion nicht Übermittlung von Informationen an die Nachkommen bedeute. Das bedeute, der vorherige Punkt impliziert diesen bereits.  
+
 ```
 - Wachstum und damit die Fähigkeit zur Entwicklung.
-```
+```  
+
 Rekursive Funktion welche mit jeder Iteration wächst, mathematisch lösbar  
 
 ### Simulierte Chemie
