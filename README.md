@@ -11,7 +11,7 @@ Diese Simulation laufen lassen, bis eins dieser virtuellen Moleküle sich selbst
 
 ### Computerviren
   
-Fork-bomb in Batch und Bash im Ordner [PETRI_DISH](PETRI_DISH)
+Fork-bomb in Batch und Bash im Ordner [PETRI_DISH](PETRI_DISH)  
 Creeper was an experimental computer program written by Bob Thomas at BBN in 1971.  
 Its original iteration was designed to move between DEC PDP-10 mainframe computers running the TENEX operating system using the ARPANET, with a later version by Ray Tomlinson designed to copy itself between computers rather than simply move.  
 This self-replicating version of Creeper is generally accepted to be the first computer worm.  
