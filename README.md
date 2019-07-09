@@ -11,8 +11,10 @@ Diese Simulation laufen lassen, bis eins dieser virtuellen Moleküle sich selbst
 
 ### Mathematik
 Rekursive Funktionen wie die Ackermann-Funktion referenzieren sich selbst in sich selbst und geben sich selbst leicht verändert wieder.  
-Ist das schon Leben?  
-![Formel1](f1.gif)
+Ist das schon Leben?   
+
+![Formel1](f1.gif)  
+  
 LaTeX:  
 ```
 \lim\limits_{n \rightarrow \infty}{f_n\left ( x \right )}= {f_n_+_1(x+y)}
