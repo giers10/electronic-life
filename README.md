@@ -1,9 +1,10 @@
 # ELECTRONIC-LIFE
-Es gilt zwischen "Leben" und "Eigenleben" zu unterscheiden. Eigenleben ist interessant für die Kunst - es ist künstliche Lebendigkeit. 
+Es gilt zwischen "Leben" und "Eigenleben" zu unterscheiden. Eigenleben ist interessant für die Kunst - es ist künstliche Lebendigkeit.  
 Dingen "Eigenleben einzuhauchen" ist sehr einfach. Animation bedeutet "Beseelung" - praktisch aber nichts anderes, als ein Graphiktrick.  
 Auch Zufallsfaktoren in Apparate hineinzubringen lässt sie wirken, als hätten sie ein Eigenleben. Ähnlich ist das mit unüberschaubar großer Komplexität der Technik so wie dessen Defekt. Das ist für den Zweck des "Eigenlebens" fast das Gleiche.  
 Mit "Leben" hingegen meine ich konkret die Fähigkeit des sich-Vermehrens, Mutierens, Stoffwechsel etc. - Eben die wissenschaftliche Definition, wie sie in der Biologie entstanden ist.  
-Dies zu Synthetisieren bedeutet nicht künstliches Leben zu erschaffen, sondern tatsächliches Leben. Das hat mit Kunst also nichts zu tun.
+Dies zu Synthetisieren bedeutet nicht künstliches Leben zu erschaffen, sondern tatsächliches Leben. Das hat mit Kunst also nichts zu tun.  
+"Künstliches Leben" ist vielleicht die Darstellung fiktiven Vermehrungsprozesses etc. Sehr interessant was hier alles dazu gehört, aber nicht in diesem Text.
   
 ## Experimente / Forschungen
 Mathematisches Leben – Möglich?  
